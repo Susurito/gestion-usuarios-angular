@@ -1,0 +1,71 @@
+.home-wrapper {
+  min-height: calc(100vh - 56px); /* resta altura del navbar */
+  background: linear-gradient(135deg, #000000 0%, #00C896 100%);
+  color: #fff;
+  padding: 2rem;
+  gap: 2rem;
+
+  .home-title {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+
+    span {
+      color: #ffdd57;
+      text-shadow: 0px 0px 10px rgba(255, 221, 87, 0.8);
+    }
+  }
+
+  .home-subtitle {
+    font-size: 1.3rem;
+    font-weight: 400;
+    max-width: 700px;
+    margin-top: 1rem;
+    line-height: 1.6;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  .home-buttons {
+    margin-top: 2rem;
+
+    .btn-home {
+      background: #ffdd57;
+      color: #333;
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 0.7rem 1.5rem;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #fff176;
+        color: #000;
+        box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+        transform: translateY(-3px);
+      }
+    }
+
+    .btn-outline-light {
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 0.7rem 1.5rem;
+      border-width: 2px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.2);
+        transform: translateY(-3px);
+      }
+    }
+  }
+}
+
+footer {
+  margin-top: auto;
+  background-color: #1E1F23;
+  color: #FFD60A;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 4px solid #00C896;
+}

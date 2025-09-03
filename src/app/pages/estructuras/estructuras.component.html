@@ -1,0 +1,40 @@
+<div class="estructuras-wrapper">
+  <section class="estructura-card shadow-lg">
+    <h2>*ngIf</h2>
+    <p *ngIf="mostrar; else noMostrar">Este texto se muestra porque 'mostrar' es true.</p>
+    <ng-template #noMostrar>
+      <p>Este texto aparece cuando 'mostrar' es false.</p>
+    </ng-template>
+    <button class="btn btn-sm btn-primary mt-2" (click)="mostrar = !mostrar">
+      {{ mostrar ? 'Ocultar' : 'Mostrar' }}
+    </button>
+  </section>
+
+  <section class="estructura-card shadow-lg">
+    <h2>*ngFor</h2>
+    <ul class="lista-frutas">
+      <li *ngFor="let fruta of frutas; let i = index">
+        {{ i + 1 }} - {{ fruta }}
+      </li>
+    </ul>
+  </section>
+
+  <section class="estructura-card shadow-lg">
+    <h2>ngSwitch</h2>
+    <select class="form-select mb-3" [(ngModel)]="opcion">
+      <option value="A">Opción A</option>
+      <option value="B">Opción B</option>
+      <option value="C">Opción C</option>
+    </select>
+
+    <div [ngSwitch]="opcion">
+      <p *ngSwitchCase="'A'">Elegiste la opción A.</p>
+      <p *ngSwitchCase="'B'">Elegiste la opción B.</p>
+      <p *ngSwitchCase="'C'">Elegiste la opción C.</p>
+      <p *ngSwitchDefault>Selecciona una opción.</p>
+    </div>
+  </section>
+</div>
+<footer>
+  &copy; 2025 Jorge Rojas Ruiz - Todos los derechos reservados
+</footer>

@@ -1,0 +1,107 @@
+/* ======== TÍTULO PRINCIPAL ======== */
+.navbar-title {
+  background-color: #2D2E32;
+  color: #FFFFFF;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-title h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+
+
+
+/* ======== NAVBAR PERSONALIZADA ======== */
+.navbar {
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background-color: #2D2E32 !important; /* Fondo gris oscuro elegante */
+  padding: 12px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  font-size: 35px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #FFFFFF !important;
+  transition: color 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.navbar-brand:hover {
+  color: #00C896 !important; /* Verde menta */
+}
+
+.navbar-nav {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5rem;
+}
+
+.nav-item {
+  list-style: none;
+}
+
+.nav-link {
+  color: #FFFFFF !important;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 16px;
+  padding: 12px 24px !important;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background-color: #00C896 !important;
+  color: #2D2E32 !important;
+}
+
+/* ======== BOTÓN TOGGLER (MÓVIL) ======== */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1); /* Hace el ícono blanco */
+}
+a {
+  text-decoration: none;
+  align-items: center;
+}
+/* ======= RESPONSIVE ======= */
+@media (max-width: 1024px) {
+  .navbar-nav {
+    flex-direction: column !important;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 0;
+  }
+
+  .nav-link {
+    font-size: 25px !important;
+    padding: 10px 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: 40px !important;
+    align-items: center;
+  }
+}

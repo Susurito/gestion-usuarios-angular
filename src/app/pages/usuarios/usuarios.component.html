@@ -1,0 +1,35 @@
+<div class="usuario-wrapper">
+  <div class="container">
+    <h2 class="mb-4">Lista de Usuarios</h2>
+
+    <div *ngIf="cargando" class="alert alert-info">
+      Cargando usuarios, por favor espera...
+    </div>
+
+    <table *ngIf="!cargando" class="table table-striped table-bordered">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Usuario</th>
+          <th>Email</th>
+          <th>Teléfono</th>
+          <th>Sitio Web</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let u of usuarios">
+          <td data-label="ID">{{ u.id }}</td>
+          <td data-label="Nombre">{{ u.name }}</td>
+          <td data-label="Usuario">{{ u.username }}</td>
+          <td data-label="Email">{{ u.email }}</td>
+          <td data-label="Teléfono">{{ u.phone }}</td>
+          <td data-label="Sitio Web">{{ u.website }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<footer>
+  &copy; 2025 Jorge Rojas Ruiz - Todos los derechos reservados
+</footer>
